@@ -42,13 +42,16 @@ dialog{max-width:min(520px,90vw);border:1px solid #d5d5d5;border-radius:6px;padd
     flex-shrink: 0;
 }
 
-.university-logo {
+.header-logos img {
     display: block;
-    width: 45px;
-    height: 45px;
+    width: 35px !important;
+    height: 35px !important;
+    max-width: 35px !important;
+    max-height: 35px !important;
     object-fit: contain;
     border-radius: 50%;
     background-color: #ffffff;
+    flex-shrink: 0;
 }
 
 /* 모바일 화면 대응 */
@@ -76,8 +79,10 @@ dialog{max-width:min(520px,90vw);border:1px solid #d5d5d5;border-radius:6px;padd
         width: 100%;
     }
 
-    .university-logo {
-        width: 35px;
-        height: 35px;
+    .header-logos img {
+        width: 25px !important;
+        height: 25px !important;
+        max-width: 25px !important;
+        max-height: 25px !important;
     }
 }
