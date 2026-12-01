@@ -1,10 +1,15 @@
 'use strict';
-const SITE={title:'말뭉치 용례 검색 시스템',corpora:[
-  {id:'20c',name:'20세기 한국어 말뭉치',file:'data/20c.json'},
-  {id:'balanced',name:'균형 말뭉치',file:'data/balanced.json'},
-  {id:'education',name:'교육용 말뭉치',file:'data/education.json'},
-  {id:'topic',name:'주제별 말뭉치',file:'data/topic.json'}
-]};
+
+const SITE = {
+    title: '말뭉치 용례 검색 시스템',
+    corpora: [
+        {id: '15c', name: '15세기', file: 'data/15c.json'},
+        {id: '16c', name: '16세기', file: 'data/16c.json'},
+        {id: '17c', name: '17세기', file: 'data/17c.json'},
+        {id: '18c', name: '18세기', file: 'data/18c.json'},
+        {id: '19c', name: '19세기', file: 'data/19c.json'}
+    ]
+};
 const $=id=>document.getElementById(id);
 const state={corpus:SITE.corpora[0],records:[],results:null,page:1,jamo:false,frequency:null,loading:false,request:0,cache:new Map(),sample:false};
 const text=(tag,value,cls)=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;return e;};
