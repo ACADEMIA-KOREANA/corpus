@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>말뭉치 용례 검색 시스템</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/search.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" id="brand">말뭉치 용례 검색 시스템</a>
+      <nav id="corpus-nav" aria-label="말뭉치 선택"></nav>
+    </div>
+  </header>
+  <main class="workspace">
+    <div class="section-bar">
+      <h1 id="corpus-title">20세기 한국어 말뭉치</h1>
+      <button type="button" class="outline blue" id="frequency-chart">빈도 차트</button>
+      <button type="button" class="outline red" id="frequency-list">빈도 목록</button>
+    </div>
+    <section class="search-panel" aria-label="용례 검색">
+      <form id="search-form" class="search-form">
+        <select id="search-mode" aria-label="검색 단위">
+          <option value="word">어절 / 원시</option>
+          <option value="contains">부분 문자열 / 원시</option>
+          <option value="lemma">형태소 / 표제어</option>
+        </select>
+        <input id="query" type="text" placeholder="검색어" aria-label="검색어" autocomplete="off" required>
+        <button type="button" class="help-button" id="help" aria-label="검색 도움말">?</button>
+        <button type="button" class="toggle-button" id="jamo" aria-pressed="false">자소 검색</button>
+        <button type="button" id="old-hangul" aria-expanded="false" aria-controls="keyboard">옛한글 입력기</button>
+        <select id="context" aria-label="앞뒤 문맥 범위">
+          <option value="5">앞뒤 5 어절</option>
+          <option value="10">앞뒤 10 어절</option>
+          <option value="20" selected>앞뒤 20 어절</option>
+          <option value="50">앞뒤 50 어절</option>
+        </select>
+        <select id="sort" aria-label="검색 결과 정렬">
+          <option value="keyword">검색어 기준 정렬</option>
+          <option value="left">왼쪽 문맥 기준 정렬</option>
+          <option value="right">오른쪽 문맥 기준 정렬</option>
+          <option value="year">연도 기준 정렬</option>
+          <option value="source">출처 기준 정렬</option>
+        </select>
+        <button class="primary" type="submit" id="submit">검색</button>
+      </form>
+      <div id="keyboard" class="keyboard" hidden>
+        <div class="keyboard-heading"><strong>옛한글 입력기</strong><span>검색어에 자모를 삽입합니다.</span><button type="button" id="keyboard-close">닫기</button></div>
+        <div id="keyboard-keys"></div>
+      </div>
+    </section>
+    <p id="status" class="status" role="status" aria-live="polite" hidden></p>
+    <section id="results" class="results-panel" hidden aria-labelledby="results-title">
+      <div class="results-toolbar"><div><h2 id="results-title">용례 검색 결과</h2><span id="result-summary"></span></div><div class="toolbar-actions"><label>페이지당 <select id="page-size"><option>10</option><option selected>20</option><option>50</option></select> 건</label><button type="button" id="download">CSV 다운로드</button></div></div>
+      <div class="table-scroll"><table class="kwic"><thead><tr><th>번호</th><th>왼쪽 문맥</th><th>검색어</th><th>오른쪽 문맥</th><th>연도</th><th>출처</th></tr></thead><tbody id="result-body"></tbody></table></div>
+      <div id="pagination" class="pagination" aria-label="검색 결과 페이지"></div>
+    </section>
+    <section id="frequency" class="results-panel" hidden aria-labelledby="frequency-title">
+      <div class="results-toolbar"><div><h2 id="frequency-title">빈도 목록</h2><span id="frequency-summary"></span></div><div class="toolbar-actions"><label>집계 기준 <select id="frequency-group"><option value="year">연도</option><option value="token">어절</option></select></label><button type="button" id="frequency-close">닫기</button></div></div>
+      <div id="frequency-content"></div>
+    </section>
+  </main>
+  <dialog id="help-dialog">
+    <h2>검색 도움말</h2>
+    <p><b>어절 / 원시:</b> 문장부호를 제외하고 검색어와 일치하는 어절 또는 연속 어절을 찾습니다.</p>
+    <p><b>부분 문자열 / 원시:</b> 어절에 포함된 문자열을 찾습니다.</p>
+    <p><b>형태소 / 표제어:</b> 형태소 주석이 있는 데이터에서 표제어를 검색합니다.</p>
+    <p><b>자소 검색:</b> 한글을 자모 단위로 분해하여 비교합니다. 부분 검색과 함께 사용하면 어절 내 자소를 찾을 수 있습니다.</p>
+    <p><b>빈도 차트·목록:</b> 검색 결과가 있으면 그 결과를, 검색 전에는 선택한 말뭉치 전체를 집계합니다.</p>
+    <p class="muted">초기 데이터는 기능 확인을 위한 가상 예시입니다.</p>
+    <form method="dialog"><button class="primary">확인</button></form>
+  </dialog>
+</body>
+</html>

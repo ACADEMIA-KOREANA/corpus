@@ -1,0 +1,338 @@
+{
+  "sample": true,
+  "description": "실제 말뭉치가 아닌 기능 검증용 가상 문장 및 예시 주석",
+  "records": [
+    {
+      "id": "20c-001",
+      "year": 1910,
+      "source": "가상 예시 문장 01",
+      "text": "학교에 가는 아이들이 길에서 책을 읽었다.",
+      "tokens": [
+        {
+          "surface": "학교에",
+          "lemmas": [
+            "학교",
+            "에"
+          ]
+        },
+        {
+          "surface": "가는",
+          "lemmas": [
+            "가다"
+          ]
+        },
+        {
+          "surface": "아이들이",
+          "lemmas": []
+        },
+        {
+          "surface": "길에서",
+          "lemmas": []
+        },
+        {
+          "surface": "책을",
+          "lemmas": [
+            "책",
+            "을"
+          ]
+        },
+        {
+          "surface": "읽었다.",
+          "lemmas": [
+            "읽다"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20c-002",
+      "year": 1920,
+      "source": "가상 예시 문장 02",
+      "text": "사람들은 마을에 모여 새로운 소식을 이야기하였다.",
+      "tokens": [
+        {
+          "surface": "사람들은",
+          "lemmas": []
+        },
+        {
+          "surface": "마을에",
+          "lemmas": []
+        },
+        {
+          "surface": "모여",
+          "lemmas": []
+        },
+        {
+          "surface": "새로운",
+          "lemmas": []
+        },
+        {
+          "surface": "소식을",
+          "lemmas": []
+        },
+        {
+          "surface": "이야기하였다.",
+          "lemmas": []
+        }
+      ]
+    },
+    {
+      "id": "20c-003",
+      "year": 1930,
+      "source": "가상 예시 문장 03",
+      "text": "오늘 아침 학교에 가서 친구와 책을 읽었다.",
+      "tokens": [
+        {
+          "surface": "오늘",
+          "lemmas": []
+        },
+        {
+          "surface": "아침",
+          "lemmas": []
+        },
+        {
+          "surface": "학교에",
+          "lemmas": [
+            "학교",
+            "에"
+          ]
+        },
+        {
+          "surface": "가서",
+          "lemmas": []
+        },
+        {
+          "surface": "친구와",
+          "lemmas": []
+        },
+        {
+          "surface": "책을",
+          "lemmas": [
+            "책",
+            "을"
+          ]
+        },
+        {
+          "surface": "읽었다.",
+          "lemmas": [
+            "읽다"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20c-004",
+      "year": 1940,
+      "source": "가상 예시 문장 04",
+      "text": "도서관에서 책을 빌려 집으로 돌아왔다.",
+      "tokens": [
+        {
+          "surface": "도서관에서",
+          "lemmas": []
+        },
+        {
+          "surface": "책을",
+          "lemmas": [
+            "책",
+            "을"
+          ]
+        },
+        {
+          "surface": "빌려",
+          "lemmas": []
+        },
+        {
+          "surface": "집으로",
+          "lemmas": []
+        },
+        {
+          "surface": "돌아왔다.",
+          "lemmas": []
+        }
+      ]
+    },
+    {
+      "id": "20c-005",
+      "year": 1950,
+      "source": "가상 예시 문장 05",
+      "text": "마을 사람들은 학교를 다시 세웠다.",
+      "tokens": [
+        {
+          "surface": "마을",
+          "lemmas": []
+        },
+        {
+          "surface": "사람들은",
+          "lemmas": []
+        },
+        {
+          "surface": "학교를",
+          "lemmas": [
+            "학교",
+            "를"
+          ]
+        },
+        {
+          "surface": "다시",
+          "lemmas": []
+        },
+        {
+          "surface": "세웠다.",
+          "lemmas": []
+        }
+      ]
+    },
+    {
+      "id": "20c-006",
+      "year": 1960,
+      "source": "가상 예시 문장 06",
+      "text": "학교 앞에 작은 서점이 생겼다.",
+      "tokens": [
+        {
+          "surface": "학교",
+          "lemmas": [
+            "학교"
+          ]
+        },
+        {
+          "surface": "앞에",
+          "lemmas": []
+        },
+        {
+          "surface": "작은",
+          "lemmas": []
+        },
+        {
+          "surface": "서점이",
+          "lemmas": []
+        },
+        {
+          "surface": "생겼다.",
+          "lemmas": []
+        }
+      ]
+    },
+    {
+      "id": "20c-007",
+      "year": 1970,
+      "source": "가상 예시 문장 07",
+      "text": "학생들은 학교에서 국어를 공부하였다.",
+      "tokens": [
+        {
+          "surface": "학생들은",
+          "lemmas": []
+        },
+        {
+          "surface": "학교에서",
+          "lemmas": [
+            "학교",
+            "에서"
+          ]
+        },
+        {
+          "surface": "국어를",
+          "lemmas": []
+        },
+        {
+          "surface": "공부하였다.",
+          "lemmas": []
+        }
+      ]
+    },
+    {
+      "id": "20c-008",
+      "year": 1980,
+      "source": "가상 예시 문장 08",
+      "text": "도서관은 많은 책을 보관하고 있었다.",
+      "tokens": [
+        {
+          "surface": "도서관은",
+          "lemmas": []
+        },
+        {
+          "surface": "많은",
+          "lemmas": []
+        },
+        {
+          "surface": "책을",
+          "lemmas": [
+            "책",
+            "을"
+          ]
+        },
+        {
+          "surface": "보관하고",
+          "lemmas": []
+        },
+        {
+          "surface": "있었다.",
+          "lemmas": []
+        }
+      ]
+    },
+    {
+      "id": "20c-009",
+      "year": 1990,
+      "source": "가상 예시 문장 09",
+      "text": "학교 도서관에 새로운 책이 들어왔다.",
+      "tokens": [
+        {
+          "surface": "학교",
+          "lemmas": [
+            "학교"
+          ]
+        },
+        {
+          "surface": "도서관에",
+          "lemmas": []
+        },
+        {
+          "surface": "새로운",
+          "lemmas": []
+        },
+        {
+          "surface": "책이",
+          "lemmas": [
+            "책",
+            "이"
+          ]
+        },
+        {
+          "surface": "들어왔다.",
+          "lemmas": []
+        }
+      ]
+    },
+    {
+      "id": "20c-010",
+      "year": 1999,
+      "source": "가상 예시 문장 10",
+      "text": "학생들은 컴퓨터를 사용하여 자료를 찾았다.",
+      "tokens": [
+        {
+          "surface": "학생들은",
+          "lemmas": []
+        },
+        {
+          "surface": "컴퓨터를",
+          "lemmas": []
+        },
+        {
+          "surface": "사용하여",
+          "lemmas": []
+        },
+        {
+          "surface": "자료를",
+          "lemmas": [
+            "자료",
+            "를"
+          ]
+        },
+        {
+          "surface": "찾았다.",
+          "lemmas": []
+        }
+      ]
+    }
+  ]
+}
